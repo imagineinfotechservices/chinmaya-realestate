@@ -298,3 +298,4 @@ export const properties: Property[] = [
     bedrooms: 0, bathrooms: 0, description: "A residential plot in Ankuli, close to schools, local shops, and everyday amenities.",
   }),
 ]
+
